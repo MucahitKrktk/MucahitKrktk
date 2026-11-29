@@ -46,10 +46,4 @@ Key Features:
 
 B.Sc. in Software Engineering (100% English-taught program) Istanbul Atlas University — Sep. 2022 – Jun. 2026
 
-📈 My GitHub Stats
-
-Show Image
-
-Show Image
-
 LinkedIn • Email
