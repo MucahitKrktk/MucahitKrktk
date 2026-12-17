@@ -2,7 +2,7 @@
 
 **Software Engineer** (B.Sc. 2026, Istanbul Atlas University). I build web, mobile and AI applications end to end, from the database to the user interface and deployment.
 
-[LinkedIn](https://www.linkedin.com/in/m%C3%BCcahit-karak%C3%BCt%C3%BCk/) · [Email](mailto:mucahitkrktk.20@gmail.com)
+[**Download CV**](https://github.com/MucahitKrktk/MucahitKrktk/raw/main/Mucahit_Karakutuk_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/m%C3%BCcahit-karak%C3%BCt%C3%BCk/) · [Email](mailto:mucahitkrktk.20@gmail.com)
 
 ## Featured projects
 
